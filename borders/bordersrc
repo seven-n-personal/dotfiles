@@ -1,0 +1,12 @@
+#!/bin/bash
+
+options=(
+  style=square
+  width=2.0
+  hidpi=on
+
+  active_color="gradient(top_left=0xfffc0000,bottom_right=0xfffc0000)"
+  inactive_color="gradient(top_left=0xb0687786,bottom_right=0xb04b5968)"
+)
+
+borders "${options[@]}"

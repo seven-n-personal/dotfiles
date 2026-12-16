@@ -1,0 +1,64 @@
+#!/bin/bash
+
+# Loads all defined colors
+source "$CONFIG_DIR/colors.sh"
+
+PLUGIN_DIR="$CONFIG_DIR/plugins"
+ITEM_DIR="$CONFIG_DIR/items"
+
+##### BAR APPEARANCE #####
+
+sketchybar --bar \
+  position=bottom \
+  height=34 \
+  margin=0 \
+  y_offset=0 \
+  blur_radius=40 \
+  color=$TN_BASE \
+  border_width=1 \
+  border_color=$BORDER_COLOR \
+  corner_radius=0 \
+  padding_left=4 \
+  padding_right=4
+
+##### DEFAULTS #####
+
+sketchybar --default \
+  icon.font="SF Pro Text:Semibold:11.5" \
+  icon.color=$ITEM_COLOR \
+  label.font="SF Pro Text:Semibold:11.5" \
+  label.color=$ITEM_COLOR \
+  background.color=$ACCENT_COLOR \
+  background.corner_radius=0 \
+  background.height=24 \
+  padding_left=3 \
+  padding_right=3 \
+  label.padding_left=8 \
+  label.padding_right=8 \
+  animation.duration=180 \
+  animation.curve=quadratic
+
+# ─────────────────────────────
+# LEFT SIDE
+# ─────────────────────────────
+
+source "$ITEM_DIR/arch_logo.sh"
+source "$ITEM_DIR/spaces.sh"
+source "$ITEM_DIR/front_app.sh"
+
+# ─────────────────────────────
+# RIGHT SIDE
+# IMPORTANT: Right side renders inside-out.
+# To get: time | date | battery | logo
+# We must load in reverse order.
+# ─────────────────────────────
+
+source "$ITEM_DIR/zen_logo.sh"
+source "$ITEM_DIR/battery.sh"
+source "$ITEM_DIR/time.sh"
+source "$ITEM_DIR/date.sh"
+
+
+##### FINALIZE #####
+
+sketchybar --update

@@ -1,0 +1,103 @@
+
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+  "cpu": { "brand": false },
+
+  "logo": {
+    "type": "kitty",
+    "source": "~/.config/fastfetch/images/heart02.png",
+    "width": 25,
+    "padding": { "top": 1, "bottom": 1, "left": 0, "right": 3 },
+    "preserveAspectRatio": true
+  },
+
+  "display": {
+    "separator": "  ",
+    "color": {
+      "keys": "#B76E79",
+      "output": "#CDD6F4"
+    },
+    "key": { "width": 8 },
+    "percent": { "type": 3 }
+  },
+
+  "modules": [
+    { "type": "custom", "showKey": false, "format": "" },
+    { "type": "custom", "showKey": false, "format": "" },
+
+
+    {
+      "type": "os",
+      "key": "OS",
+      "format": "{name} {version}",
+      "keyColor": "#B76E79",
+      "outputColor": "#CDD6F4"
+    },
+
+    {
+      "type": "cpu",
+      "key": "CPU",
+      "format": "{name}",
+      "keyColor": "#B76E79",
+      "outputColor": "#CDD6F4"
+    },
+
+    {
+      "type": "memory",
+      "key": "RAM",
+      "format": "{used:2} / {total:2}",
+      "unit": "",
+      "keyColor": "#B76E79",
+      "outputColor": "#CDD6F4"
+    },
+
+    {
+      "type": "disk",
+      "key": "Disk",
+      "folders": ["/"],
+      "format": "{size-used:2} / {size-total:2}",
+      "keyColor": "#B76E79",
+      "outputColor": "#CDD6F4"
+    },
+
+    {
+      "type": "uptime",
+      "key": "Awake",
+      "format": "{days}d {hours}h {minutes}m",
+      "keyColor": "#B76E79",
+      "outputColor": "#CDD6F4"
+    },
+
+    "break",
+    { "type": "custom", "showKey": false, "format": "" },
+    {
+      "type": "custom",
+      "key": "私信",
+      "format": "",
+      "keyColor": "#B76E79",
+      "outputColor": "#CDD6F4"
+    },
+
+    { "type": "custom", "showKey": false, "format": "あなたに出会ってしまった", "outputColor": "#CDD6F4" },
+    { "type": "custom", "showKey": false, "format": "その瞬間から、もう逃げられない", "outputColor": "#CDD6F4" },
+    { "type": "custom", "showKey": false, "format": "世界が二人を引き裂こうとも", "outputColor": "#CDD6F4" },
+    { "type": "custom", "showKey": false, "format": "この愛だけは、決して終わらない", "outputColor": "#CDD6F4" },
+    { "type": "custom", "showKey": false, "format": "" },
+    { "type": "custom", "showKey": false, "format": "" },
+    { "type": "custom", "showKey": false, "format": "" },
+  ],
+
+  "modulesDisabled": [
+    "title",
+    "colors",
+    "gpu",
+    "packages",
+    "shell",
+    "display",
+    "wm",
+    "terminal",
+    "battery",
+    "locale"
+  ]
+}

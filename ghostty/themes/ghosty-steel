@@ -1,0 +1,27 @@
+# Ghosty Steel — matched to yabai + borders + wallpaper
+
+background = #24272e
+foreground = #e6e9ef
+
+selection-foreground = #1a1d22
+selection-background = #7da6ff
+
+# ANSI palette — cool and desaturated
+
+palette = 0=#1a1d22
+palette = 1=#c94f6d
+palette = 2=#8fbf8f
+palette = 3=#b8b87a
+palette = 4=#7da6ff
+palette = 5=#9d7dff
+palette = 6=#7dbfd6
+palette = 7=#cfd6e3
+
+palette = 8=#2a2f37
+palette = 9=#e06c75
+palette = 10=#a6d189
+palette = 11=#d6c27a
+palette = 12=#a6c1ff
+palette = 13=#c0a6ff
+palette = 14=#8fd3e8
+palette = 15=#ffffff
