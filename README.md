@@ -4,6 +4,17 @@ A personal macOS configuration built around a simple, clean, and cohesive deskto
 
 The setup focuses on consistency, minimalism, and practical workflows rather than unnecessary customization.
 
+## Showcase
+
+<p align="center">
+  <img src="screenshots/01.png" width="49%" alt="Desktop setup 1">
+  <img src="screenshots/02.png" width="49%" alt="Desktop setup 2">
+  <img src="screenshots/03.png" width="49%" alt="Desktop setup 3">
+  <img src="screenshots/04.png" width="49%" alt="Desktop setup 4">
+  <img src="screenshots/05.png" width="49%" alt="Desktop setup 5">
+  <img src="screenshots/06.png" width="49%" alt="Desktop setup 6">
+</p>
+
 ## Components
 
 | Component | Purpose |
